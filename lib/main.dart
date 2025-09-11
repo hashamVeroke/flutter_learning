@@ -1,4 +1,3 @@
-import 'package:currency_converter/weather_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -11,8 +10,9 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
+      title: 'Shopping App',
       theme: ThemeData.dark(useMaterial3: true),
-      home: WeatherScreen(),
+      home: Scaffold(),
     );
   }
 }
